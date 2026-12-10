@@ -830,7 +830,81 @@ const surge: Draw = (c, w, h, t, p) => {
   }
 };
 
+/** A tilted wall of post cards scrolling like a feed; cards light up as they are liked and send hearts drifting off. */
+const feed: Draw = (c, w, h, t, p) => {
+  const cols = 8, rows = 8, cw = 1, ch = 1.32, gx = 0.24, gy = 0.28;
+  const a = -0.88, ca = Math.cos(a), sa = Math.sin(a), z0 = 4.6, f = h * 0.95;
+  const cx = w * 0.7, cy = h * (0.52 - p * 0.12);
+  const proj = (X: number, Y: number): [number, number, number] => {
+    const z = z0 + X * sa;
+    return [cx + (f * X * ca) / z, cy + (f * Y) / z, z];
+  };
+  const quad = (x0: number, y0: number, x1: number, y1: number) => {
+    const q = [proj(x0, y0), proj(x1, y0), proj(x1, y1), proj(x0, y1)];
+    poly(c, q.map(([x, y]) => [x, y]));
+    return q;
+  };
+  const period = rows * (ch + gy);
+  const hearts: [number, number, number, number][] = [];
+  for (let i = 0; i < cols; i++) {
+    const X = (i - cols / 2 + 0.6) * (cw + gx);
+    const speed = 0.16 + rand(i + 3) * 0.14;
+    const off = (t * speed + rand(i) * period) % period;
+    for (let j = -1; j < rows + 1; j++) {
+      const Y = ((j * (ch + gy) - off + period * 2) % period) - period / 2;
+      const id = i * 31 + ((Math.floor((t * speed + rand(i) * period) / period) * rows + j + 1000) % 997);
+      const [, , z] = proj(X + cw / 2, Y);
+      const depth = 0.35 + 0.65 * smooth((9 - z) / 5);
+      const edge = smooth((1 - Math.abs(Y + ch / 2) / (period / 2)) * 2.2);
+      const vis = depth * edge;
+      if (vis < 0.03) continue;
+      const pulse = Math.sin(t * 0.7 + rand(id) * 40);
+      const lit = Math.max(0, (pulse - 0.72) / 0.28);
+      quad(X, Y, X + cw, Y + ch);
+      c.fillStyle = `rgba(10,16,19,${0.8 * vis})`;
+      c.fill();
+      if (lit > 0) {
+        c.fillStyle = T(0.2 * lit * vis);
+        c.fill();
+      }
+      c.strokeStyle = lit > 0 ? I((0.45 + 0.55 * lit) * vis) : T(0.55 * vis);
+      c.lineWidth = 1 + lit * 1.2;
+      c.stroke();
+      quad(X + 0.1, Y + 0.1, X + cw - 0.1, Y + ch * 0.58);
+      c.fillStyle = T((0.12 + 0.3 * lit) * vis);
+      c.fill();
+      c.strokeStyle = T(0.35 * vis);
+      c.lineWidth = 1;
+      c.stroke();
+      c.strokeStyle = T((0.4 + 0.4 * lit) * vis);
+      for (let k = 0; k < 2; k++) {
+        const ly = Y + ch * (0.7 + k * 0.12), lx = X + 0.1 + (k ? cw * 0.45 : cw * 0.7);
+        const [ax, ay] = proj(X + 0.1, ly), [bx, by] = proj(lx, ly);
+        L(c, ax, ay, bx, by);
+      }
+      if (lit > 0.15 && Math.cos(t * 0.7 + rand(id) * 40) < 0) {
+        const [hx, hy, hz] = proj(X + cw * 0.82, Y + ch * 0.86);
+        hearts.push([hx, hy, lit, (f / hz) * 0.045 * vis]);
+      }
+    }
+  }
+  c.globalCompositeOperation = "lighter";
+  for (const [hx, hy, k, sc] of hearts) {
+    const rise = (1 - k) * 90;
+    const x = hx + Math.sin(rise * 0.08) * 6, y = hy - rise, r = Math.min(13, Math.max(5, sc * 13));
+    const fade = Math.min(1, k * 2.5);
+    glow(c, x, y, r * 3.6, fade);
+    c.fillStyle = I(fade);
+    c.beginPath();
+    c.moveTo(x, y + r * 0.9);
+    c.bezierCurveTo(x - r * 1.4, y - r * 0.1, x - r * 0.7, y - r * 1.2, x, y - r * 0.4);
+    c.bezierCurveTo(x + r * 0.7, y - r * 1.2, x + r * 1.4, y - r * 0.1, x, y + r * 0.9);
+    c.fill();
+  }
+  c.globalCompositeOperation = "source-over";
+};
+
 export const draws2 = {
   surge, ascent, strata, neural, radar, funnel, orbit, blueprint, prism, ribbons, resonance, circuit, aperture,
-  vitals, align, flock, rooftops, speed, lattice, towers, beacon, signal, scaffold, horizon, helix, rain,
+  vitals, align, flock, rooftops, speed, lattice, towers, beacon, signal, scaffold, horizon, helix, rain, feed,
 } satisfies Record<string, Draw>;

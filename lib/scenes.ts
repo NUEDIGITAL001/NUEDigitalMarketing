@@ -3,7 +3,7 @@ export type SceneKind =
   | "trails" | "contours" | "dots" | "tunnel" | "bars" | "city"
   | "ascent" | "strata" | "neural" | "radar" | "funnel" | "orbit" | "blueprint" | "prism" | "ribbons"
   | "resonance" | "circuit" | "aperture" | "vitals" | "align" | "flock" | "rooftops" | "speed" | "lattice"
-  | "surge" | "towers" | "beacon" | "signal" | "scaffold" | "horizon" | "helix" | "rain";
+  | "surge" | "towers" | "beacon" | "signal" | "scaffold" | "horizon" | "helix" | "rain" | "feed";
 
 /**
  * One scene per page, never shared. The original six sit on the hub and
@@ -42,4 +42,5 @@ export const pageScenes: Record<string, { scene: SceneKind; name: string; page: 
   "/philosophy/": { scene: "horizon", name: "Horizon", page: "Philosophy" },
   "/faq/": { scene: "helix", name: "Helix", page: "FAQs" },
   "/blog/": { scene: "rain", name: "Data Rain", page: "Blog" },
+  "/work/": { scene: "feed", name: "Feed Wall", page: "Our Work" },
 };
