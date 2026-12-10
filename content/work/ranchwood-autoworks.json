@@ -1,0 +1,292 @@
+{
+ "client": "Ranchwood Autoworks",
+ "platform": "Facebook",
+ "pageName": "Ranchwood Autoworks",
+ "pageUrl": "https://www.facebook.com/RanchwoodAuto",
+ "industry": "Automotive",
+ "blurb": "Eight months of organic Facebook content for an independent auto repair shop and its Yukon Express Care quick-lube in Yukon, OK: seasonal maintenance education, service spotlights, fleet and diesel pushes, and customer reviews.",
+ "showStats": false,
+ "facts": [
+  [
+   "Platform",
+   "Facebook"
+  ],
+  [
+   "Posts published",
+   "78"
+  ],
+  [
+   "Posting rhythm",
+   "2–3 a week"
+  ],
+  [
+   "Campaigns shown",
+   "3"
+  ]
+ ],
+ "summary": {
+  "posts": 78,
+  "start": "2026-03-04",
+  "end": "2026-10-28"
+ },
+ "groups": [
+  {
+   "id": "featured",
+   "label": "Featured"
+  },
+  {
+   "id": "winter-ready",
+   "label": "Fall & Winter Ready"
+  },
+  {
+   "id": "express-care",
+   "label": "Yukon Express Care"
+  },
+  {
+   "id": "fleet-diesel",
+   "label": "Fleet & Diesel"
+  }
+ ],
+ "posts": [
+  {
+   "id": "1739106277416058",
+   "group": "featured",
+   "date": "2026-04-15",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02cJhb2htYxGHjvTeZvtUUEXZmX9643en7jkLA4pqr6cfhW86V6wakJCSbZMQpD5cwl",
+   "copy": "\"This is a great shop! If you want stuff fixed, take it here—they do it right. They communicate, answer the phone, and nothing goes to voicemail. Every time they work on my truck, they fix what’s wrong. Thank you for being a great shop and very professional.\" – Carson Culberson \n\n#CustomerReview #ShopExcellence #TrustedService",
+   "views": 86,
+   "viewers": 46,
+   "reactions": 6,
+   "comments": 1,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1739106277416058.jpg"
+  },
+  {
+   "id": "1734198537906832",
+   "group": "featured",
+   "date": "2026-04-09",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02K1AkSPdWAjkbpieFppV1wN7cAGWeQtaX2dL1k7UevqHn43B6Mw6KEKf6q4kL9aonl",
+   "copy": "Spring travel, daily driving, weekend plans we’ve got you covered. From electrical to suspension and drivetrain repairs, everything is handled under one roof with expert care. \n\nSchedule your service appointment - https://ranchwoodautoworks.com/contact/\n\n#FullServiceAutoRepair #SpringDriving #TrustedMechanics #RanchwoodAutoWorks",
+   "views": 73,
+   "viewers": 47,
+   "reactions": 4,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1734198537906832.jpg"
+  },
+  {
+   "id": "1703959034264116",
+   "group": "featured",
+   "date": "2026-03-04",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02PGy22F88duwueFR49DMAuHvM8y7c7djEWQZJSS1LHvSMi4MvbthfJhozfFDD4rckl",
+   "copy": "Your vehicle isn’t just transportation—it’s safety, reliability, and peace of mind. At Ranchwood Auto Works, every repair is handled by ASE-certified Master Technicians who follow manufacturer-level standards on every job. \n\nSchedule expert service today - https://ranchwoodautoworks.com/contact/\n\n#ASECertified #AutoRepairExperts #TrustedAutoCare #RanchwoodAutoWorks #VehicleSafety",
+   "views": 65,
+   "viewers": 42,
+   "reactions": 2,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1703959034264116.jpg"
+  },
+  {
+   "id": "1755376625789023",
+   "group": "featured",
+   "date": "2026-05-04",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid0hXm1nLBJcbBZRDzyejVe7CBjK3qi89TYiAZdS7NfP2jqNkWVnMjfoiHLuawGpeUDl",
+   "copy": "Not everything wrong with your vehicle is obvious right away, and that’s where experience matters. Our team takes the time to actually look things over and catch small issues before they turn into bigger, more expensive problems.\n\nSchedule your service today: https://ranchwoodautoworks.com/contact/\n\n#autorepair #mechanic #carcare #engine #RanchwoodAutoWorks",
+   "views": 55,
+   "viewers": 31,
+   "reactions": 2,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1755376625789023.jpg"
+  },
+  {
+   "id": "1920242192635798",
+   "group": "featured",
+   "date": "2026-10-28",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid027WYsoJjBQ7cBkVw7LPXkoX1C8HBq2eAbuqHaxMfJe66qFYYBK8p1VFQMPocLqMkvl",
+   "copy": "The clocks go back this Sunday, November 1, and a lot more of the drive home happens with the headlights on. Watch them at the next red light. If they dim while the engine idles and brighten when you pull away, the charging system may not be keeping up. Other signs are flickering dash lights, a new battery that keeps running flat, or a car that stalls or struggles to start. Sometimes it's the alternator, and sometimes it's as simple as a loose battery cable. We test it and find out which. Call 405-350-1951.\n\nhttps://ranchwoodautoworks.com/services/",
+   "views": 45,
+   "viewers": 26,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1920242192635798.jpg"
+  },
+  {
+   "id": "1911812823478735",
+   "group": "winter-ready",
+   "date": "2026-10-20",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02br42C26SbPJq1BskCa3oRGhyBtaGvytm7bm6DnDfeukFUoRS73YKtX1izjhNWUykl",
+   "copy": "Ever wondered what the W on a bottle of oil means? It stands for winter. In 5W-30, the first number tells you how easily the oil flows when the engine is cold. A lower number gets it moving sooner on a cold start, which is exactly when your engine needs it most. The second number is how it holds up once everything's warm. That's why we don't pour one oil into every car. Yukon Express Care puts in the grade your vehicle's maker calls for, so it's ready for an Oklahoma winter as well as the summer. Call 405-350-3036.\n\nhttps://ranchwoodautoworks.com/express/",
+   "views": 24,
+   "viewers": 14,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1911812823478735.jpg"
+  },
+  {
+   "id": "1907735597219791",
+   "group": "winter-ready",
+   "date": "2026-10-16",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02SqNc63w5R4ZmL16KJCab8MaPoyTTBxPc8KJSnat4B5qeEFAaxrMHK2iKUPSTJdHGl",
+   "copy": "Antifreeze does two jobs, and most people only think about one. It keeps the coolant from freezing inside the engine on the coldest nights, and it protects the radiator, water pump and heater core from corrosion the rest of the year. Over time it breaks down and loses that protection, even when the reservoir still looks full. A quick test shows how cold yours is protected to. If it's worn out, a coolant flush replaces it with the type your vehicle was built for, before the first hard freeze. Call 405-350-1951.\n\nhttps://ranchwoodautoworks.com/services/",
+   "views": 30,
+   "viewers": 20,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1907735597219791.jpg"
+  },
+  {
+   "id": "1904633337530017",
+   "group": "winter-ready",
+   "date": "2026-10-13",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid0kHeEmoUFuYuPqkPUHKf3YgGoBPqeztrsu67D5mGao4UhdscSHDNPTR19LP3KfeErl",
+   "copy": "Here's something most drivers don't know about our shop: local body shops send cars to us for their alignments. We run two alignment machines, and setting the angles back to the manufacturer's spec after a collision repair takes the same care as it does on your daily driver. That's what yours gets when it comes in: the steering wheel back on center, no drift on a straight road, and tread that wears evenly instead of on one edge. If it's been pulling since the last pothole, bring it by. Call 405-350-1951.\n\nhttps://ranchwoodautoworks.com/services/",
+   "views": 30,
+   "viewers": 22,
+   "reactions": 2,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1904633337530017.jpg"
+  },
+  {
+   "id": "1886053219388029",
+   "group": "winter-ready",
+   "date": "2026-09-25",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02KLPZp4TqZUxJi4wA6kLJvfScnoPiusd8WM523PeJvSfcwcdTkzujFmBiaRPLcEGkl",
+   "copy": "Every repair that leaves here goes through a three-step quality control check. The technician who did the work verifies it, the work is then checked independently by someone else, and the vehicle is road tested before it comes back to you. It is deliberately more steps than it needs to be. That third step exists so a problem gets found in the shop instead of in your driveway. It runs on every repair, not just the big ones. Call 405-350-1951.\n\nhttps://ranchwoodautoworks.com/services/",
+   "views": 32,
+   "viewers": 22,
+   "reactions": 2,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1886053219388029.jpg"
+  },
+  {
+   "id": "1713554526637900",
+   "group": "express-care",
+   "date": "2026-03-16",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02JVMVVpwvt3WCNruiLRYs3YzrvP6DDMm6UKNrYWcs8ovdBuZx3S8cw3jB3V1k1LpRl",
+   "copy": "Need fast service without sacrificing quality? Yukon Express Care delivers oil changes, inspections, and routine services—performed by trained professionals who take your vehicle seriously. \n\nVisit Yukon Express Care today. https://ranchwoodautoworks.com/express/\n\n#ExpressCare #OilChangeService #YukonAutoCare #RanchwoodAutoWorks",
+   "views": 37,
+   "viewers": 21,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1713554526637900.jpg"
+  },
+  {
+   "id": "1896523795007638",
+   "group": "express-care",
+   "date": "2026-10-05",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid0iYQUMAUH9adjCxzmKU7wn28RMdERzwmC66xESBhh2oBKLpjyLS3tb2D4hNsUKwnSl",
+   "copy": "Weekdays don't always leave room for an oil change, so Yukon Express Care is open Saturday mornings too, 8 AM to 1 PM, as well as 8 to 6 Monday through Friday. It's right next door to the Ranchwood Autoworks shop at 715 S Ranchwood Blvd. Quick lube service, oil and filter changes and routine fluid checks are handled by ASE Master Technicians, using the engine oil your vehicle calls for. And if something turns up that needs the full shop, it's a few steps away. Swing by before the weekend fills up. Call 405-350-3036.\n\nhttps://ranchwoodautoworks.com/express/",
+   "views": 20,
+   "viewers": 15,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1896523795007638.jpg"
+  },
+  {
+   "id": "1883997089593642",
+   "group": "express-care",
+   "date": "2026-09-23",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid012m139arK1Ujt7MEp6D3kSGV6PUV44rsUh3fUMMusrFopDTFnt3ngZiGzSzPWx2Xl",
+   "copy": "Not every visit needs a repair bay. Yukon Express Care, right next door at 715 S Ranchwood Blvd, handles the quick end of the work: oil and filter changes and routine fluid and maintenance service, with ASE Master Technicians on site. Same people, same standards, faster in and out. And if something turns up that needs the full workshop, it is about thirty feet away. If all you need is an oil change before a fall trip, that is the door to use. Call 405-350-3036.\n\nhttps://ranchwoodautoworks.com/services/",
+   "views": 17,
+   "viewers": 13,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1883997089593642.jpg"
+  },
+  {
+   "id": "1821379802522038",
+   "group": "express-care",
+   "date": "2026-07-16",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid0ocHk3JphYt5tU8rfiWi5My9B2NYnf9uKtCg5qbkXRHp3gRZupfqmGS3vrJu8emqgl",
+   "copy": "Protect your engine from friction and extreme high-temperature oil thinning without putting your busy summer schedule on hold. Our express care setup delivers rapid fluid changes, new filters, and vital maintenance checks by trained pros who take your vehicle seriously.\n\nVisit Yukon Express Care today for a rapid, high-quality oil change at https://ranchwoodautoworks.com/express/\n\n#ExpressCare #OilChangeService #YukonAutoCare #QuickService #PreventativeMaintenance #RanchwoodAutoworks",
+   "views": 15,
+   "viewers": 13,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1821379802522038.jpg"
+  },
+  {
+   "id": "1890231658970185",
+   "group": "fleet-diesel",
+   "date": "2026-09-29",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid0es1UM9if7PqSFro27oNx39PNxiZt1YVEpob7Ce47HwamdANScZ2bceCadd53qCCpl",
+   "copy": "October through December is the worst quarter to lose a vehicle for a week, and it is the quarter most fleets head into without a plan. Booking routine service across your vehicles now, staggered so you are never short more than one at a time, costs a lot less than an emergency repair plus a driver with nothing to drive. We handle fleet maintenance for local businesses on foreign and domestic vehicles. Call 405-350-1951 and we will build it around your run days.\n\nhttps://ranchwoodautoworks.com/services/",
+   "views": 25,
+   "viewers": 17,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1890231658970185.jpg"
+  },
+  {
+   "id": "1853692939290724",
+   "group": "fleet-diesel",
+   "date": "2026-08-21",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid02AqrMvnyAmnyDYsXayWJmJewBfA9muJWakLeaNrHBZonMv5zJSoCnzpfnbpWCqoqfl",
+   "copy": "Diesel engines are built to work hard, and they ask for a different kind of know-how when something is off. Whether it is a work truck you count on every day or a diesel you tow and haul with, the wrong guess costs you time you do not have. At Ranchwood Autoworks, our team handles diesel service, diagnostics, and repair with the experience these engines need, so you get back to the job with confidence. Call 405-350-1951 to schedule diesel service in Yukon.\n\nhttps://ranchwoodautoworks.com/services/",
+   "views": 19,
+   "viewers": 12,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1853692939290724.jpg"
+  },
+  {
+   "id": "1716958576297495",
+   "group": "fleet-diesel",
+   "date": "2026-03-20",
+   "format": "Photo",
+   "permalink": "https://www.facebook.com/RanchwoodAuto/posts/pfbid034dEqsbaHhphD7BsScnthtXsh22dPZaTJD4CJnuQsWL4Ye1Td1voLMNQkYiM1QC8rl",
+   "copy": "Downtime costs money. Our diesel diagnostic and maintenance services are designed to keep your truck running efficiently, reliably, and safely—on the road and on the job.\n\n Schedule diesel diagnostics. https://ranchwoodautoworks.com/contact/\n\n#DieselMaintenance #WorkTruckService #ProfessionalAutoCare #RanchwoodAutoWorks",
+   "views": 32,
+   "viewers": 19,
+   "reactions": 2,
+   "comments": 0,
+   "shares": 0,
+   "clicks": null,
+   "image": "/work/ranchwood-autoworks/1716958576297495.jpg"
+  }
+ ]
+}
